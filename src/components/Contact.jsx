@@ -1,4 +1,4 @@
-import { openingHours, socials } from '../../constants/index.js'
+import { openingHours } from '../../constants/index.js'
 import { useGSAP } from '@gsap/react'
 import { SplitText} from 'gsap/all';
 import gsap from 'gsap';
@@ -35,47 +35,20 @@ const Contact = () => {
 	 <img src="/images/footer-left-leaf.png" alt="leaf-left" id="f-left-leaf" />
 	 
 	 <div className="content">
-		<h2>Where to Find Us</h2>
-		
+		<h2>A Bengaluru Bar Concept</h2>
 		<div>
-		 <h3>Visit Our Bar</h3>
-		 <p>100 Feet Road, HAL 2nd Stage, Indiranagar, Bengaluru 560038</p>
+		 <h3>Inspired by Indiranagar</h3>
+		 <p>Saffron Pour is a fictional cocktail bar website demo. It does not take bookings.</p>
 		</div>
-		
 		<div>
-		 <h3>Contact Us</h3>
-		 <p>+91 98450 67890</p>
-		 <p>namaste@saffronpour.in</p>
-		</div>
-		
-		<div>
-		 <h3>Open Every Day</h3>
+		 <h3>Sample Hours</h3>
 		 {openingHours.map((time) => (
-			<p key={time.day}>
-			 {time.day} : {time.time}
-			</p>
+			<p key={time.day}>{time.day}: {time.time}</p>
 		 ))}
 		</div>
-		
-		<div>
-		 <h3>Socials</h3>
-		 
-		 <div className="flex-center gap-5">
-			{socials.map((social) => (
-			 <a
-			 	key={social.name}
-				href={social.url}
-				target="_blank"
-				rel="noopener noreferrer"
-				aria-label={social.name}
-			 >
-				<img src={social.icon} />
-			 </a>
-			))}
-		 </div>
-		</div>
 		<p className="text-sm opacity-75 pt-4">
-		 &copy; 2026 QuantTechnologies. All Rights Reserved.
+		 Localized by Quant Technologies. Based on the{' '}
+		 <a className="underline" href="https://github.com/adrianhajdin/gsap_cocktails" target="_blank" rel="noopener noreferrer">JavaScript Mastery cocktail tutorial</a>.
 		</p>
 	 </div>
 	</footer>

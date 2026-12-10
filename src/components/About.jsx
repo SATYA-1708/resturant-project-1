@@ -29,7 +29,7 @@ const About = () => {
 	 <div className="mb-16 md:px-0 px-5">
 		<div className="content">
 		 <div className="md:col-span-8">
-			<p className="badge">Best Cocktails</p>
+			<p className="badge">Indian craft cocktails</p>
 			<h2>
 			 Where every detail matters <span className="text-white">-</span>
 				from muddle to garnish
@@ -43,10 +43,10 @@ const About = () => {
 			
 			<div>
 			 <p className="md:text-3xl text-xl font-bold">
-				<span>4.5</span>/5
+				Made with Indian botanicals
 			 </p>
 			 <p className="text-sm text-white-100">
-				More than +12000 customers
+				From kokum and jamun to saffron and cardamom
 			 </p>
 			</div>
 		 </div>

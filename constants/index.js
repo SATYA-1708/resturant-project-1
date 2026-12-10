@@ -8,12 +8,12 @@ const navLinks = [
 	title: "About Us",
  },
  {
-	id: "work",
+	id: "art",
 	title: "The Art",
  },
  {
 	id: "contact",
-	title: "Contact",
+	title: "Visit",
  },
 ];
 
@@ -100,38 +100,11 @@ const goodLists = [
  "Freshly muddled flavors",
 ];
 
-const storeInfo = {
- heading: "Where to Find Us",
- address: "100 Feet Road, HAL 2nd Stage, Indiranagar, Bengaluru 560038",
- contact: {
-	phone: "+91 98450 67890",
-	email: "namaste@saffronpour.in",
- },
-};
-
 const openingHours = [
  { day: "Mon–Thu", time: "11:00am – 12am" },
  { day: "Fri", time: "11:00am – 2am" },
  { day: "Sat", time: "9:00am – 2am" },
  { day: "Sun", time: "9:00am – 1am" },
-];
-
-const socials = [
- {
-	name: "Instagram",
-	icon: "/images/insta.png",
-	url: "#",
- },
- {
-	name: "X (Twitter)",
-	icon: "/images/x.png",
-	url: "#",
- },
- {
-	name: "Facebook",
-	icon: "/images/fb.png",
-	url: "#",
- },
 ];
 
 const allCocktails = [
@@ -177,7 +150,5 @@ export {
  featureLists,
  goodLists,
  openingHours,
- storeInfo,
- socials,
  allCocktails,
 };
